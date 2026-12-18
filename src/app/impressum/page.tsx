@@ -50,7 +50,7 @@ export default function ImpressumPage() {
             </h2>
             <p>
               Umsatzsteuer-Identifikationsnummer gemäß § 27a Umsatzsteuergesetz:<br />
-              DE 123 456 789
+              DE 465 716 771
             </p>
           </section>
 
@@ -59,8 +59,8 @@ export default function ImpressumPage() {
               Handelsregister
             </h2>
             <p>
-              Registergericht: Amtsgericht Musterstadt<br />
-              Registernummer: HRB 12345
+              Registergericht: Amtsgericht Zweibrücken<br />
+              Registernummer: HRB 33620
             </p>
           </section>
 
@@ -69,9 +69,10 @@ export default function ImpressumPage() {
               Verantwortlich für den Inhalt nach § 55 Abs. 2 RStV
             </h2>
             <p>
-              Max Mustermann<br />
-              Musterstraße 1<br />
-              12345 Musterstadt
+              BB Court Sports GmbH<br />
+              Terrassenweg 10<br />
+              66953 Pirmasens<br />
+              Deutschland
             </p>
           </section>
 
