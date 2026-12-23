@@ -13,6 +13,7 @@ const navLinks = [
   { href: "/preise", label: "Preise" },
   { href: "/turniere", label: "Events" },
   { href: "/regeln", label: "Regeln" },
+  { href: "/besuch", label: "Dein Besuch" },
 ];
 
 export default function Header() {
