@@ -183,7 +183,7 @@ export default function PreisePage() {
             — Courtmiete —
           </p>
           <h1
-            className="text-5xl font-bold"
+            className="text-4xl font-bold"
             style={{ color: "var(--text)", fontFamily: "var(--font-playfair)" }}
           >
             Preise
